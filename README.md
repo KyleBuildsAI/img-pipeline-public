@@ -1,5 +1,9 @@
 # img-pipeline
 
+AI-assisted prototype &middot; [Download source](https://github.com/KyleBuildsAI/img-pipeline-public/archive/refs/heads/main.zip)
+
+Run the setup commands from the extracted project folder in a Python virtual environment.
+
 Automated image processing pipeline. Watch folders for new images and
 automatically resize, generate thumbnails, convert formats, strip EXIF
 metadata, and apply watermarks.
